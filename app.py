@@ -42,7 +42,7 @@ with st.container(border= True):
         exang = 1 if exang == "yes" else 0
         oldpeak = st.number_input("OLDPEAK", min_value=0.0, max_value=10.0, step= 1.0)
         d2 = {"upsloping": 0, "flat": 1, "downsloping": 2}
-        slope = st.selectbox("SLOPe", options = d2.keys())
+        slope = st.selectbox("SLOPE", options = d2.keys())
         slope = d2[slope]
         num_vessels = st.selectbox("NUMBER OF VESSELS", options = [1,2,3,4])
         d3 = {"normal": 0, "fixed defect": 2, "reversable defect": 3}
